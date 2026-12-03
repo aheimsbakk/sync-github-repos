@@ -5,6 +5,17 @@ follow [Semantic Versioning](https://semver.org/). This file consolidates
 the seven entries formerly kept as worklogs in `docs/worklogs/` and is the
 single release record for the project.
 
+## [3.1.1] - 2026-12-03
+
+- **why:** Align tooling with the updated agent framework, which mandates the kebab-case verifier script name
+- **model:** kompis/qwen3.8-flash-next-iq3_s
+- **tags:** rename, tooling, compliance
+
+### Changed
+
+- Renamed `scripts/verify_codebase_sync.sh` to `scripts/verify-codebase-sync.sh`; updated all references in `tests/utility-scripts-test.sh`, `CONTRIBUTING.md`, and `CODEBASE.md`.
+- `CODEBASE.md`: version line now matches `VERSION`, and the obsolete snake_case naming exception is removed.
+
 ## [3.1.0] - 2026-11-27
 
 - **why:** Replace the retired worklog convention with changelog gates and add a local test framework

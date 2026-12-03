@@ -1,11 +1,11 @@
 #!/usr/bin/env bash
-# verify_codebase_sync.sh — check that every file path cited in CODEBASE.md exists
+# verify-codebase-sync.sh — check that every file path cited in CODEBASE.md exists
 #
 # Extracts backtick-quoted, path-like tokens from CODEBASE.md and verifies
 # each exists relative to the repository root. Missing paths mean CODEBASE.md
 # is out of sync with the tree (AGENTS.md Synchronization Protocol).
 #
-# Usage: scripts/verify_codebase_sync.sh [doc-file]   (default: CODEBASE.md)
+# Usage: scripts/verify-codebase-sync.sh [doc-file]   (default: CODEBASE.md)
 # Exit:  0 = all paths exist, 1 = missing paths, 2 = usage/file error
 
 set -euo pipefail

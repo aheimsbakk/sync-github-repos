@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # utility-scripts-test.sh — contracts for scripts/bump-version.sh,
-# scripts/validate-changelog.sh, and scripts/verify_codebase_sync.sh.
+# scripts/validate-changelog.sh, and scripts/verify-codebase-sync.sh.
 # Runs against sandbox copies so repository files are never modified.
 
 set -uo pipefail
@@ -46,8 +46,8 @@ expect_rc "missing model/tags bullets fail" 1 -- bash "$V" "$sandbox/bad-meta.md
 printf 'Not a changelog\n' >"$sandbox/bad-head.md"
 expect_rc "wrong first line fails" 1 -- bash "$V" "$sandbox/bad-head.md"
 
-echo "-- verify_codebase_sync.sh --"
-W="$root/scripts/verify_codebase_sync.sh"
+echo "-- verify-codebase-sync.sh --"
+W="$root/scripts/verify-codebase-sync.sh"
 expect_rc "real CODEBASE.md paths all exist" 0 -- bash "$W"
 printf 'See `does-not-exist/phantom.sh` and `sync-github-repos.sh`.\n' >"$sandbox/fake.md"
 expect_rc "phantom path reported as failure" 1 -- bash "$W" "$sandbox/fake.md"
