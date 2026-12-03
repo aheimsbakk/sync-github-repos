@@ -16,7 +16,7 @@ Codebase Map for sync-github-repos.sh
 ├── scripts/
 │   ├── bump-version.sh                # Version bumping utility
 │   ├── validate-changelog.sh          # Changelog format validator
-│   └── verify_codebase_sync.sh        # CODEBASE.md path verifier
+│   └── verify-codebase-sync.sh        # CODEBASE.md path verifier
 ├── docs/
 │   └── memory/                        # Agent decision archive (INDEX.md + archive/)
 ├── tests/
@@ -64,7 +64,7 @@ Codebase Map for sync-github-repos.sh
 | Summary Reporter | `sync-github-repos.sh` (lines 376-391) |
 | Version Bumping Utility | `scripts/bump-version.sh` |
 | Changelog Validation | `scripts/validate-changelog.sh` |
-| Codebase Sync Verification | `scripts/verify_codebase_sync.sh` |
+| Codebase Sync Verification | `scripts/verify-codebase-sync.sh` |
 | Test Runner | `tests/run.sh` |
 | Assertion Library | `tests/lib/assert.sh` |
 | CLI Contract Suite | `tests/sync-cli-test.sh` |
@@ -96,7 +96,7 @@ Codebase Map for sync-github-repos.sh
 
 ### Naming Conventions
 
-- **Files:** kebab-case (`sync-github-repos.sh`, `scripts/bump-version.sh`, `scripts/validate-changelog.sh`). Exception: `scripts/verify_codebase_sync.sh` uses snake_case because `AGENTS.md` mandates that exact name.
+- **Files:** kebab-case (`sync-github-repos.sh`, `scripts/bump-version.sh`, `scripts/validate-changelog.sh`, `scripts/verify-codebase-sync.sh`).
 - **Test suites:** kebab-case files with a -test.sh suffix, under `tests/`
 - **Variables:** UPPER_SNAKE_CASE (`VERBOSE`, `USE_HTTPS`, `DEST_DIR`)
 - **Functions:** snake_case (`usage`, `help`, `log`, `logv`, `logvv`, `process_submodules`)
@@ -109,9 +109,9 @@ Codebase Map for sync-github-repos.sh
 | Main script | `sync-github-repos.sh` |
 | Version bump | `scripts/bump-version.sh` |
 | Changelog validation | `scripts/validate-changelog.sh` |
-| Codebase sync check | `scripts/verify_codebase_sync.sh` |
+| Codebase sync check | `scripts/verify-codebase-sync.sh` |
 | Test framework | `tests/run.sh` |
 
 ## Version
 
-Current version: **3.0.3** (defined in `sync-github-repos.sh` line 8)
+Current version: **3.1.1** (defined in `sync-github-repos.sh` line 8)

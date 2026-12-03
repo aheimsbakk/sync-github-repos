@@ -40,13 +40,13 @@ scripts/validate-changelog.sh other.md   # validates another file
 
 Exit codes: 0 valid, 1 validation errors, 2 usage or file error.
 
-### scripts/verify_codebase_sync.sh
+### scripts/verify-codebase-sync.sh
 
 Checks that every file path cited in `CODEBASE.md` exists in the tree. Run
 it after any change to directory structure or file names.
 
 ```sh
-scripts/verify_codebase_sync.sh
+scripts/verify-codebase-sync.sh
 ```
 
 Exit codes: 0 all paths exist, 1 missing paths, 2 usage or file error.
@@ -56,7 +56,7 @@ Exit codes: 0 all paths exist, 1 missing paths, 2 usage or file error.
 1. Update `BLUEPRINT.md` (architecture) before coding a feature or
    architectural change.
 2. Implement and test.
-3. Update `CODEBASE.md` paths, then run `scripts/verify_codebase_sync.sh`.
+3. Update `CODEBASE.md` paths, then run `scripts/verify-codebase-sync.sh`.
 4. On wrap-up: bump the version once with `scripts/bump-version.sh`, prepend
    a changelog entry to `CHANGELOG.md` (format enforced by
    `scripts/validate-changelog.sh`), then commit with Conventional Commits
